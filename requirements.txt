@@ -1,0 +1,19 @@
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+# Retrieval & Embeddings
+sentence-transformers
+scikit-learn
+numpy
+pandas
+
+# Frontend
+streamlit
+requests
+
+# Optional but useful
+python-multipart   # for file upload support (future-proofing)
+httpx             # alternative async HTTP client (can help if scaling API calls)

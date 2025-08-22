@@ -1,0 +1,376 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "AWS"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "E-commerce Recommendation Engine",
+        "Healthcare Dashboard"
+      ],
+      "availability": "available",
+      "domains": [
+        "e-commerce",
+        "healthcare"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Michael Rodriguez",
+      "skills": [
+        "Python",
+        "scikit-learn",
+        "Pandas",
+        "SQL"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Patient Risk Prediction System",
+        "Fraud Detection"
+      ],
+      "availability": "available",
+      "domains": [
+        "healthcare",
+        "fintech"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Sarah Chen",
+      "skills": [
+        "PyTorch",
+        "Computer Vision",
+        "TensorFlow"
+      ],
+      "experience_years": 6,
+      "projects": [
+        "Medical Diagnosis Platform",
+        "Retail Shelf Vision"
+      ],
+      "availability": "busy",
+      "domains": [
+        "healthcare",
+        "retail"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Rahul Mehta",
+      "skills": [
+        "React Native",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "Ride Sharing App",
+        "Fitness Tracker"
+      ],
+      "availability": "available",
+      "domains": [
+        "mobility",
+        "fitness"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Priya Singh",
+      "skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "DevOps"
+      ],
+      "experience_years": 7,
+      "projects": [
+        "Cloud Migration",
+        "Container Orchestration"
+      ],
+      "availability": "available",
+      "domains": [
+        "cloud"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "David Kim",
+      "skills": [
+        "NLP",
+        "Transformers",
+        "Python"
+      ],
+      "experience_years": 3,
+      "projects": [
+        "Chatbot for Banking",
+        "Intent Classifier"
+      ],
+      "availability": "available",
+      "domains": [
+        "fintech"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Emily Carter",
+      "skills": [
+        "React",
+        "Node.js",
+        "GraphQL"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Customer Portal",
+        "Analytics Dashboard"
+      ],
+      "availability": "busy",
+      "domains": [
+        "saas"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Tom Becker",
+      "skills": [
+        "Python",
+        "Data Engineering",
+        "Airflow"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "ETL Pipelines",
+        "Data Lakehouse"
+      ],
+      "availability": "available",
+      "domains": [
+        "data"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Riya Kapoor",
+      "skills": [
+        "Computer Vision",
+        "OpenCV",
+        "Deep Learning"
+      ],
+      "experience_years": 3,
+      "projects": [
+        "Driver Monitoring",
+        "Quality Inspection"
+      ],
+      "availability": "available",
+      "domains": [
+        "automotive",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Daniel Lee",
+      "skills": [
+        "GCP",
+        "BigQuery",
+        "Python"
+      ],
+      "experience_years": 6,
+      "projects": [
+        "Marketing Analytics",
+        "Data Warehouse"
+      ],
+      "availability": "busy",
+      "domains": [
+        "adtech"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Fatima Noor",
+      "skills": [
+        "React Native",
+        "Firebase",
+        "UI/UX"
+      ],
+      "experience_years": 2,
+      "projects": [
+        "Food Delivery App",
+        "Event Planner"
+      ],
+      "availability": "available",
+      "domains": [
+        "foodtech"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Omar Hassan",
+      "skills": [
+        "AWS",
+        "Docker",
+        "Python"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Infra as Code",
+        "CI/CD Pipelines"
+      ],
+      "availability": "available",
+      "domains": [
+        "devops"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Neha Gupta",
+      "skills": [
+        "Python",
+        "R",
+        "Time Series"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "Demand Forecasting",
+        "Churn Prediction"
+      ],
+      "availability": "busy",
+      "domains": [
+        "retail",
+        "telecom"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Jason Park",
+      "skills": [
+        "React",
+        "Next.js",
+        "Tailwind"
+      ],
+      "experience_years": 3,
+      "projects": [
+        "Landing Page System",
+        "Design System"
+      ],
+      "availability": "available",
+      "domains": [
+        "saas"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Sonia D'Souza",
+      "skills": [
+        "Python",
+        "NLP",
+        "spaCy"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Resume Parser",
+        "Ticket Auto-Tagger"
+      ],
+      "availability": "available",
+      "domains": [
+        "hr",
+        "support"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Mark Evans",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Terraform"
+      ],
+      "experience_years": 8,
+      "projects": [
+        "Multi-tenant Platform",
+        "Autoscaling"
+      ],
+      "availability": "busy",
+      "domains": [
+        "healthcare"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Aishwarya Iyer",
+      "skills": [
+        "Python",
+        "ML",
+        "XGBoost"
+      ],
+      "experience_years": 3,
+      "projects": [
+        "Credit Scoring",
+        "Anomaly Detection"
+      ],
+      "availability": "available",
+      "domains": [
+        "fintech"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Carlos Gomez",
+      "skills": [
+        "React Native",
+        "TypeScript",
+        "Redux"
+      ],
+      "experience_years": 6,
+      "projects": [
+        "Fitness Coaching App",
+        "Telemedicine Mobile"
+      ],
+      "availability": "available",
+      "domains": [
+        "fitness",
+        "healthcare"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Harsh Patel",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Catalog Service",
+        "Reporting APIs"
+      ],
+      "availability": "available",
+      "domains": [
+        "healthcare"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Grace Liu",
+      "skills": [
+        "AWS",
+        "Docker",
+        "Serverless"
+      ],
+      "experience_years": 5,
+      "projects": [
+        "Event-driven Pipelines",
+        "Monitoring Suite"
+      ],
+      "availability": "available",
+      "domains": [
+        "cloud"
+      ]
+    }
+  ]
+}
